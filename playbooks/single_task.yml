@@ -1,0 +1,10 @@
+---
+- name: Install htop using playbook
+  hosts: webservers
+  become: true
+
+  tasks:
+    - name: Ensure htop is installed
+      apt:
+        name: htop
+        state: present
